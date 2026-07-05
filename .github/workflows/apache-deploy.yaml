@@ -92,7 +92,7 @@ jobs:
     name: Deploy static site to Apache server
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment: production
+    #environment: production
 
     env:
       # Centralise common values so they are easier to update later.
